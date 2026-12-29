@@ -1,0 +1,18 @@
+{
+  "name": "prevaj-playwright-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UI purchase flow and API order verification for the practice shop",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
